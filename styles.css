@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ body{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+header{
+    border: 1px solid black;
+    background-color: #333333;
+    color: white;
+    display: flex;
+    width: 100%;
+    height: 70px;
+}
+
+nav{
+    display: flex;
+    /*border: 1px solid white; */
+    gap: 10px;
+    align-items: center;
+    padding: 4px;
+    margin: 4px;
+    width: 100%;
+}
+
+h1{
+    flex: 1;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+ol{
+    list-style: none;
+}
+
+#btn{
+    background-color: #00bcd4;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: none;
+    height: 35px;
+    padding: 4px;
+    color: white;
+}
+
+#boton{
+    width: 100px;
+    color: #00bcd4;
+    border: none;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    
+}
+
+.centro{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    margin: 4px;
+    gap: 20px;
+}
+
+.pd1{
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: static;
+    z-index: -1;
+}
+.pd2{
+    width: 30%;
+
+}
+
+
+.contenedor{
+    height: 500px;
+    /* border: 1px solid black; */
+    border-radius: 20px;
+    /* border-style: inset; */
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.cabeza{
+    background-color: #00bcd4;
+    min-height: 15%;
+    min-width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.3); /* sombra arriba */
+
+}
+
+.cuerpo{
+    /*min-width: 100%;*/
+    position: relative;
+    bottom: 50px;
+    /*margin-left: 50px;*/
+    padding-left: 30px;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.parrafo{
+    white-space: normal;
+    width: 450px;
+}
+
+.hrmn2{
+    /* border: 1px solid black ; */
+    border-radius: 10px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    padding-left: 30px;
+    gap: 10px;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.perfil{
+    width:150px;
+    height: 150px;
+    object-fit: contain; /* se escala para mantener su relación de aspecto y encajar en el cuadro */
+    border-radius: 50%;
+    background-color: black;
+}
+
+
+
+.imagen {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.imagen1 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #00bcd4;
+}
+
+.imagen2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #00bcd4;
+}
+
+.pd2{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 10px;
+}
+
+.parte1{
+    /* border: 1px solid black; */
+    border-radius: 10%;
+    position: relative;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+}
+
+.arriba{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+}
+
+.listado {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2px;
+}
+.lado1, .lado2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#aspa{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    border: 1px solid green;
+    color: green;
+    width: 24px; 
+    height: 24px;
+    
+}
+
+#aspa2{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    border: 1px solid green;
+    color: green;
+    width: 24px; 
+    height: 24px;
+}
+
+#eliminar1{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid red;
+    color: red;
+    width: 24px; 
+    height: 24px;
+}
+
+#eliminar2{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid red;
+    color: red;
+    width: 24px; 
+    height: 24px;
+}
+
+.parte2{
+    /* border: 1px solid black; */
+    position: relative;
+    border-radius: 10%;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    height: 520px;
+    
+}
+
+
+.listado2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2px;
+}
+
+
+.lista{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
